@@ -1,0 +1,26 @@
+{
+  "name": "shringarika-fancy",
+  "version": "1.0.0",
+  "description": "Shringarika Fancy - Premium Cosmetics & Fancy Store Website",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "server": "npm run start --prefix server",
+    "server:dev": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server:dev\" \"npm run client\"",
+    "build": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server"
+  },
+  "keywords": [
+    "mern",
+    "cosmetics",
+    "e-commerce",
+    "react",
+    "express",
+    "mongodb",
+    "tailwind"
+  ],
+  "author": "Shringarika Fancy Team",
+  "license": "ISC"
+}
