@@ -187,17 +187,6 @@ export default function FeaturedProducts({ title = 'Best Sellers', filter = 'bes
             </motion.div>
           ))}
 
-          {/* If less than 8 products, show skeleton placeholders */}
-          {filteredProducts.length < 8 && Array.from({ length: 8 - filteredProducts.length }).map((_, i) => (
-            <div key={`skeleton-${i}`} className="card card-hover">
-              <div className="aspect-square skeleton bg-gradient-to-r from-primary/30 via-primary/50 to-primary/30" />
-              <div className="p-4 space-y-3">
-                <div className="h-4 w-3/4 skeleton rounded" />
-                <div className="h-3 w-1/2 skeleton rounded" />
-                <div className="h-5 w-1/4 skeleton rounded" />
-              </div>
-            </div>
-          ))}
         </div>
       </div>
     </section>
